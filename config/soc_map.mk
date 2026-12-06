@@ -19,6 +19,8 @@ else ifneq ($(filter garnet,$(AXION_TARGET_DEVICE)),)
     TARGET_BOARD_PLATFORM := sm7435
 else ifneq ($(filter avicii,$(AXION_TARGET_DEVICE)),)
     TARGET_BOARD_PLATFORM := lito
+else ifneq ($(filter a52sxq m52xq a73xq,$(AXION_TARGET_DEVICE)),)
+    TARGET_BOARD_PLATFORM := lahaina
 endif
 endif
 
